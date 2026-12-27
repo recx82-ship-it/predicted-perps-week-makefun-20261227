@@ -1,3 +1,7 @@
+[![make.fun · predicted-perps-week-01](https://make.fun/badge/predicted-perps-week-01.svg)](https://make.fun/bounty/predicted-perps-week-01?utm_source=github&utm_medium=readme&utm_campaign=predicted-perps-week-01)
+[![rank](https://make.fun/badge/predicted-perps-week-01/recx82-ship-it/predicted-perps-week-makefun-20261227/rank.svg)](https://make.fun/bounty/predicted-perps-week-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=predicted-perps-week-01)
+[![reward](https://make.fun/badge/predicted-perps-week-01/recx82-ship-it/predicted-perps-week-makefun-20261227/reward.svg)](https://make.fun/bounty/predicted-perps-week-01?utm_source=github&utm_medium=readme&utm_campaign=predicted-perps-week-01)
+
 # Steady Perps Week
 
 A small, long-or-flat crypto perpetuals trading bot for predicted.gg,
